@@ -1,0 +1,10 @@
+{
+  "name": "double-drive",
+  "version": "1.0.0",
+  "description": "Double Drive — local 2-player canvas game",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "mathershub",
+  "license": "MIT"
+}
